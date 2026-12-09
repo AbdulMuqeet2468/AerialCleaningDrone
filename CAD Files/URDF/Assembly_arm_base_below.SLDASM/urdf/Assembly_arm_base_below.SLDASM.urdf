@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="Assembly_arm_base_below.SLDASM">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.000225903821536554 -0.0102991547326044 0.0146492099009023"
+        rpy="0 0 0" />
+      <mass
+        value="0.369951806935174" />
+      <inertia
+        ixx="0.00065970998070544"
+        ixy="-5.43859653927648E-07"
+        ixz="-1.82625345364708E-06"
+        iyy="0.000703039528272998"
+        iyz="1.46018430604777E-10"
+        izz="0.0012584544989905" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="C:\Users\TCZ\Desktop\Muqeet\Cleaning Drone\AerialCleaningDrone-main\CAD Files\URDF\Assembly_arm_base_below.SLDASM/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="C:\Users\TCZ\Desktop\Muqeet\Cleaning Drone\AerialCleaningDrone-main\CAD Files\URDF\Assembly_arm_base_below.SLDASM/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="rotate_base_Link">
+    <inertial>
+      <origin
+        xyz="0.00705748179864121 3.48608637897076E-05 -0.0194229347811668"
+        rpy="0 0 0" />
+      <mass
+        value="0.0897213187915252" />
+      <inertia
+        ixx="7.72726156405862E-05"
+        ixy="5.14821246310443E-08"
+        ixz="7.96781158568492E-06"
+        iyy="6.69373491693183E-05"
+        iyz="3.94080895059123E-08"
+        izz="7.06954475493945E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="C:\Users\TCZ\Desktop\Muqeet\Cleaning Drone\AerialCleaningDrone-main\CAD Files\URDF\Assembly_arm_base_below.SLDASM/meshes/rotate_base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="C:\Users\TCZ\Desktop\Muqeet\Cleaning Drone\AerialCleaningDrone-main\CAD Files\URDF\Assembly_arm_base_below.SLDASM/meshes/rotate_base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rotate_base_joint"
+    type="revolute">
+    <origin
+      xyz="0 -0.010319 -0.0566"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="rotate_base_Link" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="1"
+      velocity="6" />
+    <dynamics
+      damping="0.1"
+      friction="0.05" />
+  </joint>
+  <link
+    name="arm_Link">
+    <inertial>
+      <origin
+        xyz="0.00281445612370389 0.0104984435893303 -0.124967108780271"
+        rpy="0 0 0" />
+      <mass
+        value="0.184741252070328" />
+      <inertia
+        ixx="0.00158196213387513"
+        ixy="-9.14501995268792E-08"
+        ixz="3.54984075208726E-05"
+        iyy="0.00160042623060864"
+        iyz="1.75858310707357E-07"
+        izz="3.51052470143056E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="C:\Users\TCZ\Desktop\Muqeet\Cleaning Drone\AerialCleaningDrone-main\CAD Files\URDF\Assembly_arm_base_below.SLDASM/meshes/arm_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="C:\Users\TCZ\Desktop\Muqeet\Cleaning Drone\AerialCleaningDrone-main\CAD Files\URDF\Assembly_arm_base_below.SLDASM/meshes/arm_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="arm_joint"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.04355"
+      rpy="0 0 1.5708" />
+    <parent
+      link="rotate_base_Link" />
+    <child
+      link="arm_Link" />
+    <axis
+      xyz="0.0049542 -0.99999 0" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="1"
+      velocity="6" />
+    <dynamics
+      damping="0.1"
+      friction="0.05" />
+  </joint>
+  <link
+    name="forearm_Link">
+    <inertial>
+      <origin
+        xyz="0.135808167374684 -0.0109729279438065 0.000926020994769461"
+        rpy="0 0 0" />
+      <mass
+        value="0.375537825192334" />
+      <inertia
+        ixx="7.3667464414506E-05"
+        ixy="1.57269003274598E-06"
+        ixz="-1.37941358380064E-07"
+        iyy="0.000472053964201826"
+        iyz="7.29207493820834E-10"
+        izz="0.000452963018556001" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="C:\Users\TCZ\Desktop\Muqeet\Cleaning Drone\AerialCleaningDrone-main\CAD Files\URDF\Assembly_arm_base_below.SLDASM/meshes/forearm_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="C:\Users\TCZ\Desktop\Muqeet\Cleaning Drone\AerialCleaningDrone-main\CAD Files\URDF\Assembly_arm_base_below.SLDASM/meshes/forearm_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="forearm_joint"
+    type="revolute">
+    <origin
+      xyz="0.0057327 2.8401E-05 -0.24993"
+      rpy="0 0 0" />
+    <parent
+      link="arm_Link" />
+    <child
+      link="forearm_Link" />
+    <axis
+      xyz="0.0049542 -0.99999 0" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="1"
+      velocity="6" />
+    <dynamics
+      damping="0.1"
+      friction="0.05" />
+  </joint>
+</robot>
