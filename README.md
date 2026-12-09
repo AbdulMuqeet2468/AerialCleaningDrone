@@ -1,3 +1,5 @@
+
+
 # Aerial Cleaning Drone
 
 An aerial drone fitted with a **3-DOF robotic arm mounted below it**, designed to clean high or hard-to-reach surfaces that people or ground-based machines find difficult to access.
@@ -6,21 +8,12 @@ The pilot flies the drone to the cleaning location and holds position. From ther
 
 ---
 
-## Demo Video
+## Image
 
-<!--
-Choose ONE of the options below and delete the other.
+<img width="891" height="650" alt="mat_sim" src="https://github.com/user-attachments/assets/002411e2-d8ed-4710-aa55-4c9050d32f23" />
 
-OPTION A: Video hosted on YouTube (works everywhere).
-Replace VIDEO_ID with your YouTube video ID, e.g. dQw4w9WgXcQ.
--->
-[![Aerial Cleaning Drone demo](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+#### Videos available in /Images
 
-<!--
-OPTION B: Video uploaded directly to GitHub.
-Edit this README on github.com, drag and drop your .mp4 into the editor,
-and GitHub will insert a link that plays inline. Paste that link on its own line here.
--->
 
 ---
 
@@ -30,7 +23,7 @@ and GitHub will insert a link that plays inline. Paste that link on its own line
 |------|-------------|--------|
 | MATLAB kinematic modelling | Forward/inverse kinematics and simulation of the 3-DOF arm | Completed |
 | Arm–wall interaction study | Studying arm reach and behaviour against flat and tilted walls, and how arm motion affects drone dynamics | In progress |
-| GUI-based arm control | Pilot interface for manual arm control and predefined cleaning sequences | See `matlab files/README.md` |
+| GUI-based arm control | Pilot interface for manual arm control and predefined cleaning sequences | See PART1_README.md` |
 
 ---
 
@@ -55,7 +48,6 @@ AerialCleaningDrone/
 ├── images/                    # Photos, diagrams and figures
 ├── software/
 │   ├── matlab files/          # Current work: MATLAB kinematic model and GUI
-│   │   └── README.md          # Detailed documentation for the MATLAB work and GUI
 │   └── python/                # Earlier work: Python code
 ├── PART1_README.md            # README for the previous work
 └── README.md                  # This file (current work)
